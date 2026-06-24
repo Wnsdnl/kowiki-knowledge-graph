@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 위키피디아 덤프 (대용량)
+KG_search/KG/dump/*.xml
+KG_search/KG/dump/*.bz2
+KG_search/KG/dump/*.gz
+
+# Faiss 인덱스 (100MB 초과)
+KG_search/KG/out/*.faiss
+KG_search/KG/out/*.pkl
+
+# nodes.csv (100MB 초과)
+KG_search/KG/out/nodes.csv
+
+# Claude Code 설정
+.claude/
