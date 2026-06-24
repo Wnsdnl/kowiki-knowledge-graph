@@ -1,4 +1,4 @@
-# kowiki-kg
+# KoWiki-Knowledge-Graph
 
 Korean Wikipedia-based Knowledge Graph construction pipeline: infobox triple extraction, property normalization, and Memgraph-based graph building.
 
